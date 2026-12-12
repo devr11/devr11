@@ -1,33 +1,94 @@
-<h1>Hello There 👋, I'm Dev Rastogi</h1>
-<h3>A passionate Full Stack developer | 3d web developer</h3>
-<p>Full-stack developer with hands-on experience building scalable web applications using modern JavaScript frameworks and cloud services. Skilled across the entire development lifecycle—from designing RESTful APIs and database architectures to delivering polished, responsive frontends. Complemented by 3D and animation capabilities, enabling creation of immersive UI experiences and interactive product visuals. Strong focus on performance, clean code, and building user-centric features that blend functionality with engaging visual design.</p>
+<h1 align="center">Hi 👋, I'm Dev Rastogi</h1>
+<h3 align="center">Full-Stack Developer · AI Engineering & LLM Agents</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=devr11" alt="devr11" /></a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/dev-rastogi-ab7692313/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:rastogi.db1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-- 🌱 I’m currently learning **Next.js, backend scalability, WebGL shaders in Three.js**
+---
 
-- 👯 I’m looking to collaborate on **open-source full-stack & 3D animation libraries**
+## 👨‍💻 About Me
 
-- 🤝 I’m looking for help with **advanced WebGL, shaders & performance optimization**
+I'm a Software Engineering student (BCA, IIMT University) and full-stack developer who builds
+scalable web and mobile applications, and adds AI on top of them: LLM-powered features, agent
+workflows and real-time systems. I care about clean code, performance and user-centric products.
 
-- 💬 Ask me about **React, Node.js, GSAP, Three.js, modern full-stack development**
+- 🔭 Building **AI-powered applications** with LLM agents and agentic workflows (LangGraph)
+- 🌱 Currently learning: **Microservices architecture, backend scalability, advanced Next.js**
+- 💼 Previously a **Full Stack Developer Intern at Psyber Technologies**, where I built a cross-platform
+  React Native app with OTP-based authentication
+- 🤝 Open to **full-stack / AI engineering roles** and open-source collaboration
+- 💬 Ask me about: React, Node.js, React Native, AI agents, microservices
 
-- 📫 How to reach me **rastogi.db1@gmail.com**
+---
 
--  📄 You can check my [LinkedIn](https://www.linkedin.com/in/dev-rastogi-ab7692313/) for more details about work experience.
+## 🚀 Featured Projects
 
-- ⚡ Fun fact **I mix backend logic + 3D visuals to make web apps feel alive 🚀**
+### 🎤 Intervyou.AI: AI-Powered Interview Platform
+Personalized, role-specific mock interviews with dynamic question generation and real-time interaction,
+plus subscriptions and payments.
+**Stack:** `React` `Node.js` `Express.js` `MongoDB` `Firebase Authentication` `LLM APIs` `Razorpay`
+🔗 [Live demo](https://intervyou-1-ox9p.onrender.com/) · [Source](https://github.com/devr11/Intervyou)
 
+### ⚡ Vertex.AI: AI Code Editor
+An AI-powered code editor with LLM agents, real-time streaming responses and a microservices backend,
+deployed on AWS.
+**Stack:** `React` `Node.js` `Microservices` `Redis` `LLM Agents` `Real-time Streaming` `Docker` `AWS`
+🔗 [Live demo](https://d2waclgy0ebjm3.cloudfront.net/) · [Source](https://github.com/devr11/VertexAI)
 
+### 🏥 DoctorDM: Appointment Management App
+Doctor appointment management with a React Native / web admin panel.
+**Stack:** `React Native` `Express` `Prisma` `PostgreSQL`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/NextJS-Light.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://threejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/ThreeJS-Dark.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://threejs.org/" target="_blank" rel="noreferrer"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB32IBQVrRvc592ip-Z9ptKHRxA_YEatYQ4Q&s" alt="nextjs" width="40" height="40"/> </a>    <a href="https://mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg" alt="mongodb" width="40" height="40"/> </a>  <a href="https://mysql.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="nodejs" width="40" height="40"/> </a>  </p>
+### 🐾 Pets24x7: Pet Services Directory
+**Stack:** `React` `TypeScript` `Vite` `Express` `Prisma`
 
-<div style="display: flex; flex-direction: row; margin-bottom: 20px;">
-    <img align="left" style="margin: 10px;" src="https://github-readme-stats.vercel.app/api/top-langs?username=devr11&show_icons=true&locale=en&layout=compact&theme=dark" alt="devr11" />
-    <img align="center" style="margin: 10px;" src="https://github-readme-stats.vercel.app/api?username=devr11&&include_all_commits=true&count_private=true&show_icons=true&locale=en&theme=dark" alt="devr11" />
-</div>
+---
 
-<div align="left">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=devr11&theme=dark" alt="devr11" />
-</div>
+## 🛠️ Tech Stack
+
+**Languages**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Frontend & Mobile**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & Databases**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**AI, Cloud & DevOps**
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-4CAF50?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devr11&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devr11&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">⚡ Building scalable full-stack systems powered by AI.</p>
